@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        flex-direction: column;
+        
+        height:100vh;
+    }
+      
+    #container1 {
+        display:flex;
+        justify-content:space-evenly;
+        align-items:center;
+        flex-direction: column;
+        box-shadow: 0 0 20px black;
+        height: 300px;
+        width:50%;
+        box-decoration-break: clone;
+        background-image:url(https://www.sierraclub.org/sites/default/files/styles/sierra_full_page_width/public/2023-05/SIERRA-CLOUDS-WB.jpg.webp?itok=rp3L8O36);
+        background-image: repeat;
+        background-color: white;
+
+    }
+    #container2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            box-shadow:0 0 20px;
+            color:red;
+            width: 50%;
+            height:30vh;     
+        }
+</style>
+</head>
+
+<body>
+    <div id="container1">
+        <h2>🌩Weather App</h2>
+
+        <div>
+            <input type="text" placeholder="enter a city" required id="climate"/>
+            <button id="btn">Search</button>
+       </div>
+
+        <div id="result"></div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
